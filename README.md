@@ -1,4 +1,4 @@
-## 👋 Hi, i'm Anthony Alfari
+## 👋 Hi, i'm Anthony Alfaro
 
 I'm interested in learning more about full-stack development. I'm currently building projects with Node.JS and React to gain more experience in Web Development.
 
