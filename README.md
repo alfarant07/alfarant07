@@ -2,7 +2,7 @@
 
 I'm interested in learning more about full-stack development. I'm currently building projects with Node.JS and React to gain more experience in Web Development.
 
-
+I am currently coding in C/C++ for courses I am currently taking as well as having previous experience in Java and Python.
 
 
 
