@@ -1,4 +1,10 @@
-## Hi there 👋
+## 👋 Hi, i'm Anthony Alfari
+
+I'm interested in learning more about full-stack development. I'm currently building projects with Node.JS and React to gain more experience in Web Development.
+
+
+
+
 
 <!--
 **alfarant07/alfarant07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
