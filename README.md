@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, i'm Anthony Alfaro<br>I'm interested in learning more about full-stack development. I'm currently building projects with Node.JS and React to gain more experience in Web Development.<br><br>I am currently coding in C/C++ for courses I am currently taking as well as having previous experience in Java and Python.<br><br>My next planned project is creating a Discord Bot in Python that can be utilized to facilitate D&D Campaigns by storing events that transpired in the Campaign and storing individual player sheets that can be referenced within a discord server. The purpose of the bot is to help campaigns that have large gaps in between sessions in order to ease the tasks on the Dungeon Master in having to remember every detail of events and allowing less coupling on the campaign.
+👋 Hi, i'm Anthony Alfaro<br>I'm interested in learning more about full-stack development. I'm currently building projects with Node.JS and React to gain more experience in Web Development.<br><br>I am currently coding in C/C++ for courses I am currently taking as well as having previous experience in Java and Python.<br><br>My current project I am working on is a full-stack flight ecommerce website :).
 
 
 # 💻 Tech Stack:
